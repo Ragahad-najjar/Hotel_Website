@@ -1,0 +1,959 @@
+.affinity-room-management {
+    padding: 40px 0 80px;
+    background-color: #F5F5F0;
+    min-height: 100vh;
+    font-family: 'Montserrat', sans-serif;
+}
+
+.container {
+    max-width: 1400px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+/* ===== Header ===== */
+.affinity-room-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 30px;
+    padding: 0 20px;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.affinity-room-back-btn {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    padding: 10px 20px;
+    background: white;
+    color: #0A1A2F;
+    border: 1px solid #E0E0E0;
+    border-radius: 40px;
+    font-size: 14px;
+    font-weight: 500;
+    cursor: pointer;
+    transition: all 0.3s;
+}
+
+.affinity-room-back-btn:hover {
+    border-color: #D4AF37;
+    color: #D4AF37;
+}
+
+.affinity-room-title {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+}
+
+.affinity-room-title-icon {
+    font-size: 40px;
+    color: #D4AF37;
+}
+
+.affinity-room-title h1 {
+    font-size: 32px;
+    font-weight: 600;
+    color: #0A1A2F;
+    margin-bottom: 8px;
+    font-family: 'Playfair Display', serif;
+}
+
+.affinity-room-title p {
+    font-size: 16px;
+    color: #2C3E50;
+    margin: 0;
+}
+
+.affinity-room-actions {
+    display: flex;
+    gap: 16px;
+}
+
+.affinity-room-add-btn {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    padding: 12px 28px;
+    background: #D4AF37;
+    color: #0A1A2F;
+    border: none;
+    border-radius: 40px;
+    font-size: 15px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s;
+}
+
+.affinity-room-add-btn:hover {
+    background: #0A1A2F;
+    color: white;
+    transform: translateY(-2px);
+    box-shadow: 0 10px 20px rgba(212, 175, 55, 0.2);
+}
+
+.affinity-room-export-btn {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    padding: 12px 28px;
+    background: white;
+    color: #0A1A2F;
+    border: 1px solid #E0E0E0;
+    border-radius: 40px;
+    font-size: 15px;
+    font-weight: 500;
+    cursor: pointer;
+    transition: all 0.3s;
+}
+
+.affinity-room-export-btn:hover {
+    border-color: #D4AF37;
+    color: #D4AF37;
+    background: rgba(212, 175, 55, 0.05);
+}
+
+/* ===== Stats Cards ===== */
+.affinity-room-stats {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+    gap: 24px;
+    margin-bottom: 30px;
+    padding: 0 20px;
+}
+
+.affinity-room-stat-card {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    padding: 24px;
+    background: white;
+    border-radius: 16px;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.03);
+    border: 1px solid rgba(212, 175, 55, 0.1);
+    transition: all 0.3s;
+}
+
+.affinity-room-stat-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 15px 30px rgba(0, 0, 0, 0.08);
+    border-color: #D4AF37;
+}
+
+.affinity-room-stat-card.affinity-room-stat-gold {
+    border-bottom: 4px solid #D4AF37;
+}
+
+.affinity-room-stat-card.affinity-room-stat-navy {
+    border-bottom: 4px solid #0A1A2F;
+}
+
+.affinity-room-stat-icon {
+    width: 60px;
+    height: 60px;
+    border-radius: 16px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 28px;
+}
+
+.affinity-room-stat-gold .affinity-room-stat-icon {
+    background: rgba(212, 175, 55, 0.1);
+    color: #D4AF37;
+}
+
+.affinity-room-stat-navy .affinity-room-stat-icon {
+    background: rgba(10, 26, 47, 0.05);
+    color: #0A1A2F;
+}
+
+.affinity-room-stat-info h3 {
+    font-size: 28px;
+    font-weight: 700;
+    color: #0A1A2F;
+    margin-bottom: 4px;
+    line-height: 1;
+}
+
+.affinity-room-stat-info p {
+    font-size: 14px;
+    color: #2C3E50;
+    margin-bottom: 8px;
+}
+
+.affinity-room-stat-change {
+    font-size: 12px;
+    color: #27ae60;
+    background: rgba(39, 174, 96, 0.1);
+    padding: 4px 10px;
+    border-radius: 20px;
+    display: inline-block;
+}
+
+/* ===== Search and Filters ===== */
+.affinity-room-filters-section {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 20px;
+    padding: 0 20px;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.affinity-room-search {
+    position: relative;
+    flex: 1;
+    min-width: 300px;
+}
+
+.affinity-room-search-icon {
+    position: absolute;
+    left: 16px;
+    top: 50%;
+    transform: translateY(-50%);
+    color: #2C3E50;
+    opacity: 0.5;
+}
+
+.affinity-room-search input {
+    width: 100%;
+    padding: 14px 16px 14px 48px;
+    border: 1px solid #E0E0E0;
+    border-radius: 40px;
+    font-size: 15px;
+    color: #0A1A2F;
+    background: white;
+    transition: all 0.3s;
+}
+
+.affinity-room-search input:focus {
+    outline: none;
+    border-color: #D4AF37;
+    box-shadow: 0 0 0 3px rgba(212, 175, 55, 0.1);
+}
+
+.affinity-room-filters {
+    display: flex;
+    gap: 16px;
+}
+
+.affinity-room-filter-group {
+    position: relative;
+    min-width: 180px;
+}
+
+.affinity-room-filter-icon {
+    position: absolute;
+    left: 16px;
+    top: 50%;
+    transform: translateY(-50%);
+    color: #D4AF37;
+    font-size: 14px;
+}
+
+.affinity-room-filter-select {
+    width: 100%;
+    padding: 14px 16px 14px 44px;
+    border: 1px solid #E0E0E0;
+    border-radius: 40px;
+    font-size: 14px;
+    color: #0A1A2F;
+    background: white;
+    cursor: pointer;
+    transition: all 0.3s;
+    appearance: none;
+}
+
+.affinity-room-filter-select:hover {
+    border-color: #D4AF37;
+}
+
+.affinity-room-filter-select:focus {
+    outline: none;
+    border-color: #D4AF37;
+    box-shadow: 0 0 0 3px rgba(212, 175, 55, 0.1);
+}
+
+/* ===== Results Count ===== */
+.affinity-room-results {
+    padding: 0 20px;
+    margin-bottom: 20px;
+}
+
+.affinity-room-results span {
+    font-size: 14px;
+    color: #2C3E50;
+    font-weight: 500;
+}
+
+/* ===== Rooms Grid ===== */
+.affinity-room-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(400px, 1fr));
+    gap: 24px;
+    padding: 0 20px;
+}
+
+.affinity-room-card {
+    background: white;
+    border-radius: 16px;
+    overflow: hidden;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.03);
+    border: 1px solid rgba(212, 175, 55, 0.1);
+    transition: all 0.3s;
+    display: flex;
+    flex-direction: column;
+}
+
+.affinity-room-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 15px 30px rgba(0, 0, 0, 0.08);
+    border-color: #D4AF37;
+}
+
+.affinity-room-image-wrapper {
+    position: relative;
+    height: 200px;
+    overflow: hidden;
+}
+
+.affinity-room-image {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.5s;
+}
+
+.affinity-room-card:hover .affinity-room-image {
+    transform: scale(1.05);
+}
+
+.affinity-room-badges {
+    position: absolute;
+    top: 16px;
+    left: 16px;
+    display: flex;
+    gap: 8px;
+    flex-wrap: wrap;
+}
+
+/* ===== Room Badges ===== */
+.affinity-room-badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    padding: 6px 14px;
+    border-radius: 30px;
+    font-size: 12px;
+    font-weight: 600;
+    background: white;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+}
+
+.affinity-room-badge svg {
+    font-size: 12px;
+}
+
+.affinity-room-badge.available {
+    background: rgba(39, 174, 96, 0.9);
+    color: white;
+}
+
+.affinity-room-badge.occupied {
+    background: rgba(212, 175, 55, 0.9);
+    color: #0A1A2F;
+}
+
+.affinity-room-badge.maintenance {
+    background: rgba(231, 76, 60, 0.9);
+    color: white;
+}
+
+.affinity-room-type-badge {
+    display: inline-flex;
+    align-items: center;
+    padding: 6px 14px;
+    border-radius: 30px;
+    font-size: 12px;
+    font-weight: 600;
+    background: rgba(10, 26, 47, 0.8);
+    color: white;
+}
+
+/* ===== Room Card Content ===== */
+.affinity-room-card-content {
+    padding: 20px;
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+}
+
+.affinity-room-card-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    margin-bottom: 12px;
+}
+
+.affinity-room-name {
+    font-size: 18px;
+    font-weight: 600;
+    color: #0A1A2F;
+    margin-bottom: 4px;
+    font-family: 'Playfair Display', serif;
+}
+
+.affinity-room-number {
+    font-size: 13px;
+    color: #2C3E50;
+}
+
+.affinity-room-rating {
+    display: flex;
+    align-items: center;
+    gap: 4px;
+    background: #F5F5F0;
+    padding: 6px 12px;
+    border-radius: 30px;
+}
+
+.affinity-room-rating-star {
+    color: #D4AF37;
+    font-size: 12px;
+}
+
+.affinity-room-rating span {
+    font-size: 13px;
+    font-weight: 600;
+    color: #0A1A2F;
+}
+
+.affinity-room-reviews {
+    color: #2C3E50;
+    font-size: 11px;
+}
+
+.affinity-room-description {
+    font-size: 14px;
+    color: #2C3E50;
+    line-height: 1.5;
+    margin-bottom: 16px;
+    display: -webkit-box;
+    -webkit-line-clamp: 2;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+}
+
+/* ===== Room Specs ===== */
+.affinity-room-specs {
+    display: flex;
+    gap: 16px;
+    margin-bottom: 16px;
+    padding: 12px 0;
+    border-top: 1px solid #F0F0F0;
+    border-bottom: 1px solid #F0F0F0;
+}
+
+.affinity-room-spec-item {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    font-size: 13px;
+    color: #2C3E50;
+}
+
+.affinity-room-spec-item svg {
+    color: #D4AF37;
+}
+
+/* ===== Room Amenities ===== */
+.affinity-room-amenities {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-bottom: 20px;
+}
+
+.affinity-room-amenity-tag {
+    display: inline-flex;
+    align-items: center;
+    gap: 4px;
+    padding: 6px 12px;
+    background: #F5F5F0;
+    border-radius: 30px;
+    font-size: 12px;
+    color: #2C3E50;
+}
+
+.affinity-room-amenity-tag svg {
+    color: #D4AF37;
+    font-size: 11px;
+}
+
+/* ===== Card Footer ===== */
+.affinity-room-card-footer {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 16px;
+}
+
+.affinity-room-price {
+    display: flex;
+    align-items: baseline;
+    gap: 2px;
+}
+
+.affinity-room-price-currency {
+    font-size: 16px;
+    font-weight: 600;
+    color: #D4AF37;
+}
+
+.affinity-room-price-amount {
+    font-size: 24px;
+    font-weight: 700;
+    color: #0A1A2F;
+}
+
+.affinity-room-price-period {
+    font-size: 12px;
+    color: #2C3E50;
+    margin-left: 2px;
+}
+
+.affinity-room-card-actions {
+    display: flex;
+    gap: 8px;
+}
+
+.affinity-room-action-btn {
+    width: 36px;
+    height: 36px;
+    border-radius: 8px;
+    border: 1px solid #E0E0E0;
+    background: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    transition: all 0.3s;
+    color: #2C3E50;
+}
+
+.affinity-room-action-btn:hover {
+    transform: translateY(-2px);
+}
+
+.affinity-room-action-btn.edit:hover {
+    background: #D4AF37;
+    border-color: #D4AF37;
+    color: white;
+}
+
+.affinity-room-action-btn.delete:hover {
+    background: #e74c3c;
+    border-color: #e74c3c;
+    color: white;
+}
+
+.affinity-room-action-btn.view:hover {
+    background: #0A1A2F;
+    border-color: #0A1A2F;
+    color: white;
+}
+
+/* ===== Status Action Buttons ===== */
+.affinity-room-status-actions {
+    display: flex;
+    gap: 8px;
+    flex-wrap: wrap;
+}
+
+.affinity-room-status-btn {
+    flex: 1;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 6px;
+    padding: 10px;
+    border-radius: 8px;
+    font-size: 12px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s;
+    border: 1px solid transparent;
+}
+
+.affinity-room-status-btn.available {
+    background: rgba(39, 174, 96, 0.1);
+    color: #27ae60;
+}
+
+.affinity-room-status-btn.available:hover {
+    background: #27ae60;
+    color: white;
+}
+
+.affinity-room-status-btn.occupied {
+    background: rgba(212, 175, 55, 0.1);
+    color: #D4AF37;
+}
+
+.affinity-room-status-btn.occupied:hover {
+    background: #D4AF37;
+    color: #0A1A2F;
+}
+
+.affinity-room-status-btn.maintenance {
+    background: rgba(231, 76, 60, 0.1);
+    color: #e74c3c;
+}
+
+.affinity-room-status-btn.maintenance:hover {
+    background: #e74c3c;
+    color: white;
+}
+
+/* ===== No Results ===== */
+.affinity-room-no-results {
+    text-align: center;
+    padding: 60px 20px;
+    background: white;
+    border-radius: 16px;
+    margin: 20px;
+}
+
+.affinity-room-no-results-icon {
+    font-size: 64px;
+    color: #D4AF37;
+    opacity: 0.5;
+    margin-bottom: 20px;
+}
+
+.affinity-room-no-results h3 {
+    font-size: 24px;
+    color: #0A1A2F;
+    margin-bottom: 10px;
+    font-family: 'Playfair Display', serif;
+}
+
+.affinity-room-no-results p {
+    font-size: 16px;
+    color: #2C3E50;
+    margin-bottom: 20px;
+}
+
+.affinity-room-clear-btn {
+    padding: 12px 30px;
+    background: #D4AF37;
+    color: #0A1A2F;
+    border: none;
+    border-radius: 40px;
+    font-size: 15px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s;
+}
+
+.affinity-room-clear-btn:hover {
+    background: #0A1A2F;
+    color: white;
+}
+
+/* ===== Modal Styles ===== */
+.affinity-room-modal-overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: rgba(0, 0, 0, 0.6);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    z-index: 2000;
+    animation: affinityRoomFadeIn 0.3s ease;
+}
+
+.affinity-room-modal {
+    background: white;
+    border-radius: 20px;
+    width: 90%;
+    max-width: 900px;
+    max-height: 90vh;
+    overflow-y: auto;
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.2);
+    animation: affinityRoomSlideIn 0.3s ease;
+}
+
+.affinity-room-modal-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 24px 30px;
+    border-bottom: 1px solid #F0F0F0;
+}
+
+.affinity-room-modal-header h3 {
+    font-size: 22px;
+    font-weight: 600;
+    color: #0A1A2F;
+    margin: 0;
+    font-family: 'Playfair Display', serif;
+}
+
+.affinity-room-modal-close {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    border: none;
+    background: #F5F5F0;
+    font-size: 24px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    transition: all 0.3s;
+    color: #2C3E50;
+}
+
+.affinity-room-modal-close:hover {
+    background: #e74c3c;
+    color: white;
+}
+
+.affinity-room-modal form {
+    padding: 30px;
+}
+
+.affinity-room-modal-form-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+    margin-bottom: 24px;
+}
+
+.affinity-room-form-group {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.affinity-room-form-group.affinity-room-full-width {
+    grid-column: span 2;
+}
+
+.affinity-room-form-group label {
+    font-size: 13px;
+    font-weight: 600;
+    color: #0A1A2F;
+}
+
+.affinity-room-form-group input,
+.affinity-room-form-group select,
+.affinity-room-form-group textarea {
+    padding: 12px 16px;
+    border: 1px solid #E0E0E0;
+    border-radius: 8px;
+    font-size: 14px;
+    color: #0A1A2F;
+    background: #F5F5F0;
+    transition: all 0.3s;
+    font-family: inherit;
+}
+
+.affinity-room-form-group input:focus,
+.affinity-room-form-group select:focus,
+.affinity-room-form-group textarea:focus {
+    outline: none;
+    border-color: #D4AF37;
+    background: white;
+    box-shadow: 0 0 0 3px rgba(212, 175, 55, 0.1);
+}
+
+.affinity-room-form-group textarea {
+    resize: vertical;
+}
+
+.affinity-room-modal-actions {
+    display: flex;
+    justify-content: flex-end;
+    gap: 16px;
+    padding-top: 24px;
+    border-top: 1px solid #F0F0F0;
+}
+
+.affinity-room-btn-primary {
+    padding: 14px 36px;
+    background: #D4AF37;
+    color: #0A1A2F;
+    border: none;
+    border-radius: 40px;
+    font-size: 15px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s;
+}
+
+.affinity-room-btn-primary:hover {
+    background: #0A1A2F;
+    color: white;
+    transform: translateY(-2px);
+}
+
+.affinity-room-btn-secondary {
+    padding: 14px 36px;
+    background: white;
+    color: #2C3E50;
+    border: 1px solid #E0E0E0;
+    border-radius: 40px;
+    font-size: 15px;
+    font-weight: 500;
+    cursor: pointer;
+    transition: all 0.3s;
+}
+
+.affinity-room-btn-secondary:hover {
+    border-color: #D4AF37;
+    color: #D4AF37;
+    background: rgba(212, 175, 55, 0.05);
+}
+
+/* ===== Animations ===== */
+@keyframes affinityRoomFadeIn {
+    from {
+        opacity: 0;
+    }
+    to {
+        opacity: 1;
+    }
+}
+
+@keyframes affinityRoomSlideIn {
+    from {
+        transform: translateY(30px);
+        opacity: 0;
+    }
+    to {
+        transform: translateY(0);
+        opacity: 1;
+    }
+}
+
+/* ===== Responsive Design ===== */
+@media screen and (max-width: 992px) {
+    .affinity-room-header {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+    
+    .affinity-room-actions {
+        width: 100%;
+    }
+    
+    .affinity-room-add-btn,
+    .affinity-room-export-btn {
+        flex: 1;
+        justify-content: center;
+    }
+    
+    .affinity-room-filters-section {
+        flex-direction: column;
+        align-items: stretch;
+    }
+    
+    .affinity-room-search {
+        width: 100%;
+    }
+    
+    .affinity-room-filters {
+        width: 100%;
+    }
+    
+    .affinity-room-filter-group {
+        flex: 1;
+    }
+}
+
+@media screen and (max-width: 768px) {
+    .affinity-room-title h1 {
+        font-size: 28px;
+    }
+    
+    .affinity-room-stats {
+        grid-template-columns: 1fr;
+    }
+    
+    .affinity-room-grid {
+        grid-template-columns: 1fr;
+    }
+    
+    .affinity-room-modal-form-grid {
+        grid-template-columns: 1fr;
+    }
+    
+    .affinity-room-form-group.affinity-room-full-width {
+        grid-column: span 1;
+    }
+    
+    .affinity-room-modal-actions {
+        flex-direction: column-reverse;
+    }
+    
+    .affinity-room-btn-primary,
+    .affinity-room-btn-secondary {
+        width: 100%;
+    }
+    
+    .affinity-room-specs {
+        flex-wrap: wrap;
+    }
+}
+
+@media screen and (max-width: 480px) {
+    .affinity-room-header {
+        padding: 0 10px;
+    }
+    
+    .affinity-room-title h1 {
+        font-size: 24px;
+    }
+    
+    .affinity-room-filters {
+        flex-direction: column;
+    }
+    
+    .affinity-room-card-footer {
+        flex-direction: column;
+        gap: 16px;
+        align-items: flex-start;
+    }
+    
+    .affinity-room-status-actions {
+        flex-direction: column;
+    }
+}
+
+/* ===== Scrollbar Styles ===== */
+.affinity-room-management ::-webkit-scrollbar {
+    width: 8px;
+    height: 8px;
+}
+
+.affinity-room-management ::-webkit-scrollbar-track {
+    background: #F5F5F0;
+}
+
+.affinity-room-management ::-webkit-scrollbar-thumb {
+    background: #D4AF37;
+    border-radius: 4px;
+}
+
+.affinity-room-management ::-webkit-scrollbar-thumb:hover {
+    background: #B4941C;
+}

@@ -1,0 +1,995 @@
+/* ===== Restaurant & Services Page Styles - The Affinity Hotel ===== */
+.affinity-restaurant-page {
+    padding: 60px 0 100px;
+    background-color: #F5F5F0;
+    min-height: 100vh;
+    font-family: 'Montserrat', sans-serif;
+}
+
+.container {
+    max-width: 1400px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+/* ===== Header ===== */
+.affinity-restaurant-header {
+    text-align: center;
+    margin-bottom: 50px;
+}
+
+.affinity-restaurant-header h1 {
+    font-size: 42px;
+    font-weight: 600;
+    color: #0A1A2F;
+    margin-bottom: 15px;
+    font-family: 'Playfair Display', serif;
+}
+
+.gold-text {
+    color: #D4AF37;
+    font-weight: 600;
+}
+
+.affinity-restaurant-header p {
+    font-size: 18px;
+    color: #2C3E50;
+    max-width: 800px;
+    margin: 0 auto;
+    line-height: 1.6;
+}
+
+/* ===== Tabs Navigation ===== */
+.affinity-restaurant-tabs {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    margin-bottom: 50px;
+    flex-wrap: wrap;
+}
+
+.tab-btn {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 15px 35px;
+    background: white;
+    border: 1px solid #E0E0E0;
+    border-radius: 50px;
+    font-size: 16px;
+    font-weight: 600;
+    color: #2C3E50;
+    cursor: pointer;
+    transition: all 0.3s;
+}
+
+.tab-btn svg {
+    font-size: 18px;
+    color: #D4AF37;
+}
+
+.tab-btn:hover {
+    border-color: #D4AF37;
+    color: #D4AF37;
+    transform: translateY(-3px);
+    box-shadow: 0 10px 25px rgba(212, 175, 55, 0.1);
+}
+
+.tab-btn.active {
+    background: #D4AF37;
+    color: #0A1A2F;
+    border-color: #D4AF37;
+}
+
+.tab-btn.active svg {
+    color: #0A1A2F;
+}
+
+/* ===== Restaurant Info Cards ===== */
+.affinity-restaurant-info {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 30px;
+    margin-bottom: 50px;
+}
+
+.info-card {
+    display: flex;
+    align-items: flex-start;
+    gap: 20px;
+    padding: 25px;
+    background: white;
+    border-radius: 16px;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.03);
+    border: 1px solid rgba(212, 175, 55, 0.1);
+    transition: all 0.3s;
+}
+
+.info-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 15px 30px rgba(0, 0, 0, 0.08);
+    border-color: #D4AF37;
+}
+
+.info-card svg {
+    font-size: 32px;
+    color: #D4AF37;
+    flex-shrink: 0;
+}
+
+.info-card h3 {
+    font-size: 18px;
+    font-weight: 600;
+    color: #0A1A2F;
+    margin-bottom: 10px;
+    font-family: 'Playfair Display', serif;
+}
+
+.info-card p {
+    font-size: 14px;
+    color: #2C3E50;
+    margin-bottom: 5px;
+}
+
+.info-card p:last-child {
+    margin-bottom: 0;
+}
+
+/* ===== Category Filters ===== */
+.affinity-menu-categories {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    margin-bottom: 40px;
+    flex-wrap: wrap;
+}
+
+.category-btn {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    padding: 12px 25px;
+    background: white;
+    border: 1px solid #E0E0E0;
+    border-radius: 40px;
+    font-size: 14px;
+    font-weight: 500;
+    color: #2C3E50;
+    cursor: pointer;
+    transition: all 0.3s;
+}
+
+.category-btn svg {
+    font-size: 16px;
+    color: #D4AF37;
+}
+
+.category-btn:hover {
+    border-color: #D4AF37;
+    color: #D4AF37;
+}
+
+.category-btn.active {
+    background: #D4AF37;
+    color: #0A1A2F;
+    border-color: #D4AF37;
+}
+
+.category-btn.active svg {
+    color: #0A1A2F;
+}
+
+/* ===== Menu Grid ===== */
+.affinity-menu-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(380px, 1fr));
+    gap: 30px;
+}
+
+.menu-item-card {
+    background: white;
+    border-radius: 16px;
+    overflow: hidden;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.03);
+    border: 1px solid rgba(212, 175, 55, 0.1);
+    transition: all 0.3s;
+    display: flex;
+    flex-direction: column;
+}
+
+.menu-item-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.08);
+    border-color: #D4AF37;
+}
+
+.menu-item-image {
+    position: relative;
+    height: 220px;
+    overflow: hidden;
+}
+
+.menu-item-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.5s;
+}
+
+.menu-item-card:hover .menu-item-image img {
+    transform: scale(1.08);
+}
+
+.popular-badge {
+    position: absolute;
+    top: 15px;
+    right: 15px;
+    background: #D4AF37;
+    color: #0A1A2F;
+    padding: 6px 15px;
+    border-radius: 30px;
+    font-size: 12px;
+    font-weight: 600;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+.menu-item-content {
+    padding: 25px;
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+}
+
+.menu-item-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 12px;
+}
+
+.menu-item-header h3 {
+    font-size: 20px;
+    font-weight: 600;
+    color: #0A1A2F;
+    font-family: 'Playfair Display', serif;
+    margin: 0;
+}
+
+.menu-item-price {
+    font-size: 24px;
+    font-weight: 700;
+    color: #D4AF37;
+}
+
+.menu-item-description {
+    font-size: 14px;
+    color: #2C3E50;
+    line-height: 1.6;
+    margin-bottom: 15px;
+    flex: 1;
+}
+
+.menu-item-details {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 20px;
+    padding-bottom: 15px;
+    border-bottom: 1px solid #F0F0F0;
+}
+
+.menu-item-details span {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    font-size: 13px;
+    color: #2C3E50;
+}
+
+.dietary-tags {
+    display: flex;
+    gap: 5px;
+    flex-wrap: wrap;
+    justify-content: flex-end;
+}
+
+.dietary-tag {
+    font-size: 11px;
+    padding: 4px 10px;
+    background: #F5F5F0;
+    border-radius: 20px;
+    color: #2C3E50;
+}
+
+.order-btn {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 12px 20px;
+    background: #0A1A2F;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-size: 15px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s;
+    margin-top: auto;
+}
+
+.order-btn:hover {
+    background: #D4AF37;
+    transform: translateX(5px);
+}
+
+.order-btn svg {
+    transition: transform 0.3s;
+}
+
+.order-btn:hover svg {
+    transform: translateX(5px);
+}
+
+/* ===== Spa Tab Styles ===== */
+.affinity-spa-header {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.affinity-spa-header h2 {
+    font-size: 32px;
+    font-weight: 600;
+    color: #0A1A2F;
+    margin-bottom: 15px;
+    font-family: 'Playfair Display', serif;
+}
+
+.affinity-spa-header p {
+    font-size: 18px;
+    color: #2C3E50;
+}
+
+.affinity-spa-features {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    margin-bottom: 50px;
+    flex-wrap: wrap;
+}
+
+.feature-badge {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    padding: 12px 25px;
+    background: white;
+    border-radius: 40px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.03);
+    border: 1px solid rgba(212, 175, 55, 0.1);
+    font-size: 15px;
+    font-weight: 500;
+    color: #0A1A2F;
+}
+
+.feature-badge svg {
+    color: #D4AF37;
+}
+
+.affinity-spa-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(350px, 1fr));
+    gap: 30px;
+    margin-bottom: 50px;
+}
+
+.spa-service-card {
+    background: white;
+    border-radius: 16px;
+    overflow: hidden;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.03);
+    border: 1px solid rgba(212, 175, 55, 0.1);
+    transition: all 0.3s;
+}
+
+.spa-service-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.08);
+    border-color: #D4AF37;
+}
+
+.spa-service-image {
+    height: 200px;
+    overflow: hidden;
+}
+
+.spa-service-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.5s;
+}
+
+.spa-service-card:hover .spa-service-image img {
+    transform: scale(1.08);
+}
+
+.spa-service-content {
+    padding: 25px;
+    position: relative;
+}
+
+.spa-service-icon {
+    position: absolute;
+    top: -25px;
+    right: 25px;
+    width: 50px;
+    height: 50px;
+    background: #D4AF37;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #0A1A2F;
+    font-size: 24px;
+    box-shadow: 0 5px 15px rgba(212, 175, 55, 0.3);
+}
+
+.spa-service-content h3 {
+    font-size: 20px;
+    font-weight: 600;
+    color: #0A1A2F;
+    margin-bottom: 12px;
+    font-family: 'Playfair Display', serif;
+    padding-right: 40px;
+}
+
+.spa-service-content p {
+    font-size: 14px;
+    color: #2C3E50;
+    line-height: 1.6;
+    margin-bottom: 20px;
+}
+
+.spa-service-details {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 20px;
+    padding-top: 15px;
+    border-top: 1px solid #F0F0F0;
+}
+
+.spa-service-details span {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    font-size: 14px;
+    color: #2C3E50;
+}
+
+.spa-price {
+    font-size: 22px;
+    font-weight: 700;
+    color: #D4AF37;
+}
+
+.spa-book-btn {
+    width: 100%;
+    padding: 12px;
+    background: #0A1A2F;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-size: 15px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s;
+}
+
+.spa-book-btn:hover {
+    background: #D4AF37;
+}
+
+.affinity-spa-info {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 30px;
+    margin-top: 30px;
+}
+
+.info-box {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    padding: 20px;
+    background: white;
+    border-radius: 12px;
+    border: 1px solid rgba(212, 175, 55, 0.1);
+}
+
+.info-box svg {
+    font-size: 28px;
+    color: #D4AF37;
+}
+
+.info-box h4 {
+    font-size: 16px;
+    font-weight: 600;
+    color: #0A1A2F;
+    margin-bottom: 5px;
+}
+
+.info-box p {
+    font-size: 14px;
+    color: #2C3E50;
+    margin: 0;
+}
+
+/* ===== Kids Club Tab Styles ===== */
+.affinity-kids-header {
+    text-align: center;
+    margin-bottom: 50px;
+}
+
+.affinity-kids-header h2 {
+    font-size: 32px;
+    font-weight: 600;
+    color: #0A1A2F;
+    margin-bottom: 15px;
+    font-family: 'Playfair Display', serif;
+}
+
+.affinity-kids-header p {
+    font-size: 18px;
+    color: #2C3E50;
+}
+
+.affinity-kids-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(350px, 1fr));
+    gap: 30px;
+    margin-bottom: 50px;
+}
+
+.kids-service-card {
+    background: white;
+    border-radius: 16px;
+    overflow: hidden;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.03);
+    border: 1px solid rgba(212, 175, 55, 0.1);
+    transition: all 0.3s;
+}
+
+.kids-service-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.08);
+    border-color: #D4AF37;
+}
+
+.kids-service-image {
+    height: 200px;
+    overflow: hidden;
+}
+
+.kids-service-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.5s;
+}
+
+.kids-service-card:hover .kids-service-image img {
+    transform: scale(1.08);
+}
+
+.kids-service-content {
+    padding: 25px;
+    position: relative;
+}
+
+.kids-service-icon {
+    position: absolute;
+    top: -25px;
+    right: 25px;
+    width: 50px;
+    height: 50px;
+    background: #D4AF37;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #0A1A2F;
+    font-size: 24px;
+    box-shadow: 0 5px 15px rgba(212, 175, 55, 0.3);
+}
+
+.kids-service-content h3 {
+    font-size: 20px;
+    font-weight: 600;
+    color: #0A1A2F;
+    margin-bottom: 12px;
+    font-family: 'Playfair Display', serif;
+    padding-right: 40px;
+}
+
+.kids-service-content p {
+    font-size: 14px;
+    color: #2C3E50;
+    line-height: 1.6;
+    margin-bottom: 20px;
+}
+
+.kids-service-details {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    margin-bottom: 20px;
+    padding: 15px;
+    background: #F5F5F0;
+    border-radius: 8px;
+}
+
+.kids-service-details span {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 13px;
+    color: #2C3E50;
+}
+
+.kids-service-details svg {
+    color: #D4AF37;
+}
+
+.kids-book-btn {
+    width: 100%;
+    padding: 12px;
+    background: #0A1A2F;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-size: 15px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s;
+}
+
+.kids-book-btn:hover {
+    background: #D4AF37;
+}
+
+.affinity-kids-info {
+    background: white;
+    padding: 30px;
+    border-radius: 16px;
+    border: 1px solid rgba(212, 175, 55, 0.1);
+}
+
+.affinity-kids-info h3 {
+    font-size: 22px;
+    font-weight: 600;
+    color: #0A1A2F;
+    margin-bottom: 20px;
+    font-family: 'Playfair Display', serif;
+}
+
+.info-list p {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    font-size: 16px;
+    color: #2C3E50;
+    margin-bottom: 15px;
+}
+
+.info-list p:last-child {
+    margin-bottom: 0;
+}
+
+.info-list svg {
+    color: #D4AF37;
+    font-size: 18px;
+}
+
+/* ===== Other Services Tab Styles ===== */
+.affinity-services-header {
+    text-align: center;
+    margin-bottom: 50px;
+}
+
+.affinity-services-header h2 {
+    font-size: 32px;
+    font-weight: 600;
+    color: #0A1A2F;
+    margin-bottom: 15px;
+    font-family: 'Playfair Display', serif;
+}
+
+.affinity-services-header p {
+    font-size: 18px;
+    color: #2C3E50;
+}
+
+.affinity-services-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+    gap: 30px;
+    margin-bottom: 50px;
+}
+
+.service-card {
+    background: white;
+    border-radius: 16px;
+    overflow: hidden;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.03);
+    border: 1px solid rgba(212, 175, 55, 0.1);
+    transition: all 0.3s;
+}
+
+.service-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.08);
+    border-color: #D4AF37;
+}
+
+.service-image {
+    height: 200px;
+    overflow: hidden;
+}
+
+.service-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.5s;
+}
+
+.service-card:hover .service-image img {
+    transform: scale(1.08);
+}
+
+.service-content {
+    padding: 25px;
+    position: relative;
+}
+
+.service-icon {
+    position: absolute;
+    top: -25px;
+    right: 25px;
+    width: 50px;
+    height: 50px;
+    background: #D4AF37;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #0A1A2F;
+    font-size: 24px;
+    box-shadow: 0 5px 15px rgba(212, 175, 55, 0.3);
+}
+
+.service-content h3 {
+    font-size: 20px;
+    font-weight: 600;
+    color: #0A1A2F;
+    margin-bottom: 12px;
+    font-family: 'Playfair Display', serif;
+    padding-right: 40px;
+}
+
+.service-content p {
+    font-size: 14px;
+    color: #2C3E50;
+    line-height: 1.6;
+    margin-bottom: 15px;
+}
+
+.service-hours {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 13px;
+    color: #2C3E50;
+    margin-bottom: 20px;
+    padding: 10px;
+    background: #F5F5F0;
+    border-radius: 8px;
+}
+
+.service-hours svg {
+    color: #D4AF37;
+}
+
+.service-btn {
+    width: 100%;
+    padding: 12px;
+    background: #0A1A2F;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-size: 15px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s;
+}
+
+.service-btn:hover {
+    background: #D4AF37;
+}
+
+.affinity-services-contact {
+    text-align: center;
+    padding: 40px;
+    background: white;
+    border-radius: 16px;
+    border: 1px solid rgba(212, 175, 55, 0.1);
+}
+
+.affinity-services-contact h3 {
+    font-size: 24px;
+    font-weight: 600;
+    color: #0A1A2F;
+    margin-bottom: 15px;
+    font-family: 'Playfair Display', serif;
+}
+
+.affinity-services-contact p {
+    font-size: 16px;
+    color: #2C3E50;
+    margin-bottom: 25px;
+}
+
+.contact-buttons {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.call-btn, .email-btn {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 15px 35px;
+    border: none;
+    border-radius: 50px;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s;
+}
+
+.call-btn {
+    background: #D4AF37;
+    color: #0A1A2F;
+}
+
+.call-btn:hover {
+    background: #0A1A2F;
+    color: white;
+    transform: translateY(-3px);
+}
+
+.email-btn {
+    background: #0A1A2F;
+    color: white;
+}
+
+.email-btn:hover {
+    background: #D4AF37;
+    color: #0A1A2F;
+    transform: translateY(-3px);
+}
+
+/* ===== Responsive Design ===== */
+@media screen and (max-width: 1200px) {
+    .affinity-restaurant-info {
+        grid-template-columns: repeat(2, 1fr);
+    }
+    
+    .affinity-spa-info {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media screen and (max-width: 992px) {
+    .affinity-restaurant-header h1 {
+        font-size: 36px;
+    }
+    
+    .affinity-menu-grid {
+        grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+    }
+    
+    .affinity-spa-grid {
+        grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+    }
+    
+    .affinity-kids-grid {
+        grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+    }
+}
+
+@media screen and (max-width: 768px) {
+    .affinity-restaurant-header h1 {
+        font-size: 32px;
+    }
+    
+    .affinity-restaurant-info {
+        grid-template-columns: 1fr;
+    }
+    
+    .affinity-spa-info {
+        grid-template-columns: 1fr;
+    }
+    
+    .contact-buttons {
+        flex-direction: column;
+    }
+    
+    .call-btn, .email-btn {
+        width: 100%;
+        justify-content: center;
+    }
+    
+    .tab-btn {
+        padding: 12px 25px;
+        font-size: 14px;
+    }
+}
+
+@media screen and (max-width: 480px) {
+    .affinity-restaurant-header h1 {
+        font-size: 28px;
+    }
+    
+    .affinity-restaurant-header p {
+        font-size: 16px;
+    }
+    
+    .menu-item-header {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 10px;
+    }
+    
+    .menu-item-price {
+        font-size: 20px;
+    }
+    
+    .menu-item-details {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 10px;
+    }
+    
+    .dietary-tags {
+        justify-content: flex-start;
+    }
+    
+    .spa-service-content h3,
+    .kids-service-content h3,
+    .service-content h3 {
+        font-size: 18px;
+    }
+}
+
+/* ===== Scrollbar Styles ===== */
+.affinity-restaurant-page ::-webkit-scrollbar {
+    width: 8px;
+    height: 8px;
+}
+
+.affinity-restaurant-page ::-webkit-scrollbar-track {
+    background: #F5F5F0;
+}
+
+.affinity-restaurant-page ::-webkit-scrollbar-thumb {
+    background: #D4AF37;
+    border-radius: 4px;
+}
+
+.affinity-restaurant-page ::-webkit-scrollbar-thumb:hover {
+    background: #B4941C;
+}

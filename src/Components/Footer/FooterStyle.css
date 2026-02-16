@@ -1,0 +1,338 @@
+/* التذييل */
+.footer {
+    background-color: #2C3E50;
+    color: white;
+}
+
+/* الجزء العلوي */
+.footer-top {
+    padding: 60px 0 40px;
+}
+
+.footer-content {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 40px;
+}
+
+@media (min-width: 768px) {
+    .footer-content {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (min-width: 1024px) {
+    .footer-content {
+        grid-template-columns: 2fr repeat(3, 1fr);
+    }
+}
+
+/* العلامة التجارية */
+.footer-brand {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.footer-logo {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.footer-logo-icon {
+    width: 50px;
+    height: 50px;
+    background-color: #D4AF37;
+    color: #2C3E50;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 24px;
+    font-weight: bold;
+}
+
+.footer-logo-text {
+    display: flex;
+    flex-direction: column;
+}
+
+.footer-logo-title {
+    font-size: 24px;
+    margin: 0;
+    color: white;
+}
+
+.footer-logo-subtitle {
+    font-size: 12px;
+    color: rgba(255, 255, 255, 0.7);
+    margin: 0;
+}
+
+.footer-description {
+    font-size: 14px;
+    line-height: 1.6;
+    color: rgba(255, 255, 255, 0.8);
+    max-width: 400px;
+}
+
+/* وسائل التواصل الاجتماعي */
+.footer-social {
+    display: flex;
+    gap: 10px;
+}
+
+.social-icon {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    font-size: 18px;
+    transition: transform 0.3s ease, opacity 0.3s ease;
+}
+
+.social-icon:hover {
+    transform: translateY(-3px);
+    opacity: 0.9;
+}
+
+/* النشرة البريدية */
+.footer-newsletter {
+    margin-top: 20px;
+}
+
+.newsletter-title {
+    font-size: 18px;
+    font-weight: 600;
+    margin-bottom: 15px;
+    color: white;
+}
+
+.newsletter-form {
+    display: flex;
+    border-radius: 30px;
+    overflow: hidden;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+.newsletter-input {
+    flex: 1;
+    padding: 12px 20px;
+    border: none;
+    font-size: 14px;
+    font-family: 'Montserrat', sans-serif;
+}
+
+.newsletter-input:focus {
+    outline: none;
+}
+
+.newsletter-button {
+    background-color: #D4AF37;
+    color: white;
+    padding: 12px 25px;
+    font-size: 14px;
+    font-weight: 600;
+    border: none;
+    transition: background-color 0.3s ease;
+}
+
+.newsletter-button:hover {
+    background-color: #0A1A2F;
+}
+
+/* روابط التذييل */
+.footer-links {
+    display: flex;
+    flex-direction: column;
+}
+
+.footer-links-title {
+    font-size: 18px;
+    font-weight: 600;
+    margin-bottom: 20px;
+    color: white;
+}
+
+.footer-links-list {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.footer-link-item {
+    margin-bottom: 12px;
+}
+
+.footer-link {
+    font-size: 14px;
+    color: rgba(255, 255, 255, 0.8);
+    transition: color 0.3s ease, padding-left 0.3s ease;
+}
+
+.footer-link:hover {
+    color: #D4AF37;
+    padding-left: 5px;
+}
+
+/* الفاصل */
+.footer-divider {
+    height: 1px;
+    background-color: rgba(255, 255, 255, 0.1);
+    margin: 0;
+}
+
+/* الجزء السفلي */
+.footer-bottom {
+    padding: 30px 0;
+}
+
+.footer-bottom-content {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+}
+
+@media (min-width: 768px) {
+    .footer-bottom-content {
+        flex-direction: row;
+        justify-content: space-between;
+    }
+}
+
+/* حقوق النشر */
+.footer-copyright {
+    font-size: 14px;
+    color: rgba(255, 255, 255, 0.7);
+}
+
+/* طرق الدفع */
+.footer-payments {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.payments-label {
+    font-size: 12px;
+    color: rgba(255, 255, 255, 0.7);
+}
+
+.payment-icons {
+    display: flex;
+    gap: 10px;
+}
+
+.payment-icon {
+    font-size: 24px;
+    color: rgba(255, 255, 255, 0.8);
+    transition: color 0.3s ease;
+}
+
+.payment-icon:hover {
+    color: #D4AF37;
+}
+
+/* الروابط القانونية */
+.footer-legal {
+    display: flex;
+    gap: 20px;
+}
+
+.legal-link {
+    font-size: 14px;
+    color: rgba(255, 255, 255, 0.8);
+    transition: color 0.3s ease;
+}
+
+.legal-link:hover {
+    color: #D4AF37;
+}
+
+/* شهادات الجودة */
+.footer-badges {
+    background-color: #0A1A2F;
+    padding: 30px 0;
+}
+
+.badges-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 40px;
+}
+
+.trust-badge {
+    text-align: center;
+}
+
+.badge-rating {
+    font-size: 28px;
+    font-weight: bold;
+    color: #D4AF37;
+    margin-bottom: 5px;
+}
+
+.badge-label {
+    font-size: 12px;
+    color: rgba(255, 255, 255, 0.7);
+    letter-spacing: 1px;
+}
+
+/* معلومات الاتصال السريعة */
+.footer-quick-contact {
+    background-color: #1A2530;
+    padding: 30px 0;
+}
+
+.quick-contact-container {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 30px;
+}
+
+@media (min-width: 768px) {
+    .quick-contact-container {
+        grid-template-columns: repeat(3, 1fr);
+    }
+}
+
+.quick-contact-item {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.quick-contact-icon {
+    font-size: 24px;
+    color: #D4AF37;
+    flex-shrink: 0;
+}
+
+.quick-contact-text {
+    display: flex;
+    flex-direction: column;
+}
+
+.quick-contact-title {
+    font-size: 14px;
+    font-weight: 600;
+    margin-bottom: 5px;
+    color: rgba(255, 255, 255, 0.9);
+}
+
+.quick-contact-detail {
+    font-size: 16px;
+    color: white;
+    margin: 0;
+}
+@media (max-width:480px) {
+    .newsletter-form{
+        flex-direction: column;
+    }
+}

@@ -1,0 +1,146 @@
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=Montserrat:wght@300;400;500;600;700&display=swap');
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: 'Montserrat', sans-serif;
+  line-height: 1.6;
+  color: #333333;
+  background-color: #ffffff;
+}
+
+/* تنسيقات للنصوص */
+h1, h2, h3, h4, h5, h6 {
+  font-family: 'Playfair Display', serif;
+  font-weight: 700;
+  line-height: 1.2;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+button {
+  cursor: pointer;
+  border: none;
+  font-family: inherit;
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+}
+
+/* ===== كلاس الحاوية الأساسية ===== */
+.affinity-container {
+  width: 100%;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding-left: 20px;
+  padding-right: 20px;
+}
+
+/* ===== كلاسات مساعدة - كلها مسبوقة بـ affinity- ===== */
+.affinity-gold {
+  color: #D4AF37 !important;
+}
+
+.affinity-navy {
+  color: #0A1A2F !important;
+}
+
+.affinity-cream {
+  color: #F5F5F0 !important;
+}
+
+.affinity-charcoal {
+  color: #2C3E50 !important;
+}
+
+.affinity-bg-gold {
+  background-color: #D4AF37 !important;
+}
+
+.affinity-bg-navy {
+  background-color: #0A1A2F !important;
+}
+
+.affinity-bg-cream {
+  background-color: #F5F5F0 !important;
+}
+
+.affinity-bg-charcoal {
+  background-color: #2C3E50 !important;
+}
+
+/* محاذاة النصوص */
+.affinity-text-center {
+  text-align: center;
+}
+
+.affinity-text-left {
+  text-align: left;
+}
+
+.affinity-text-right {
+  text-align: right;
+}
+
+/* الظلال */
+.affinity-shadow-light {
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+.affinity-shadow-medium {
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+}
+
+.affinity-shadow-heavy {
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.15);
+}
+
+/* الزوايا المدورة */
+.affinity-rounded-sm {
+  border-radius: 5px;
+}
+
+.affinity-rounded-md {
+  border-radius: 10px;
+}
+
+.affinity-rounded-lg {
+  border-radius: 20px;
+}
+
+.affinity-rounded-circle {
+  border-radius: 50%;
+}
+
+.affinity-rounded-full {
+  border-radius: 9999px;
+}
+
+/* التباعد - مسبوق بـ affinity- */
+.affinity-p-sm { padding: 10px; }
+.affinity-p-md { padding: 20px; }
+.affinity-p-lg { padding: 30px; }
+.affinity-p-xl { padding: 40px; }
+
+.affinity-mt-sm { margin-top: 10px; }
+.affinity-mt-md { margin-top: 20px; }
+.affinity-mt-lg { margin-top: 30px; }
+.affinity-mt-xl { margin-top: 40px; }
+
+.affinity-mb-sm { margin-bottom: 10px; }
+.affinity-mb-md { margin-bottom: 20px; }
+.affinity-mb-lg { margin-bottom: 30px; }
+.affinity-mb-xl { margin-bottom: 40px; }

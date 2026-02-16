@@ -1,0 +1,1009 @@
+
+.affinity-dashboard {
+    padding: 30px;
+    background-color: #F5F5F0;
+    min-height: 100vh;
+    font-family: 'Montserrat', sans-serif;
+}
+
+/* ===== Header ===== */
+.affinity-dashboard-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 30px;
+    padding: 20px 30px;
+    background: white;
+    border-radius: 16px;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.03);
+}
+
+.affinity-dashboard-header-left {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+}
+
+.affinity-dashboard-logo {
+    font-size: 40px;
+    color: #D4AF37;
+}
+
+.affinity-dashboard-header-left h1 {
+    font-size: 24px;
+    font-weight: 600;
+    color: #0A1A2F;
+    margin-bottom: 4px;
+    font-family: 'Playfair Display', serif;
+}
+
+.affinity-dashboard-header-left p {
+    font-size: 14px;
+    color: #2C3E50;
+    margin: 0;
+}
+
+.affinity-dashboard-header-right {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.affinity-dashboard-search {
+    position: relative;
+    width: 300px;
+}
+
+.affinity-dashboard-search svg {
+    position: absolute;
+    left: 16px;
+    top: 50%;
+    transform: translateY(-50%);
+    color: #2C3E50;
+    opacity: 0.5;
+}
+
+.affinity-dashboard-search input {
+    width: 100%;
+    padding: 12px 16px 12px 48px;
+    border: 1px solid #E0E0E0;
+    border-radius: 40px;
+    font-size: 14px;
+    color: #0A1A2F;
+    background: #F5F5F0;
+    transition: all 0.3s;
+}
+
+.affinity-dashboard-search input:focus {
+    outline: none;
+    border-color: #D4AF37;
+    background: white;
+    box-shadow: 0 0 0 3px rgba(212, 175, 55, 0.1);
+}
+
+.affinity-dashboard-notification {
+    position: relative;
+    width: 44px;
+    height: 44px;
+    border-radius: 50%;
+    border: 1px solid #E0E0E0;
+    background: white;
+    color: #2C3E50;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    transition: all 0.3s;
+}
+
+.affinity-dashboard-notification:hover {
+    border-color: #D4AF37;
+    color: #D4AF37;
+    transform: translateY(-2px);
+}
+
+.affinity-dashboard-notification-badge {
+    position: absolute;
+    top: -4px;
+    right: -4px;
+    background: #e74c3c;
+    color: white;
+    font-size: 11px;
+    font-weight: 600;
+    padding: 4px 6px;
+    border-radius: 20px;
+    min-width: 20px;
+}
+
+.affinity-dashboard-profile {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 8px 16px;
+    background: #F5F5F0;
+    border-radius: 40px;
+}
+
+.affinity-dashboard-avatar {
+    width: 40px;
+    height: 40px;
+    background: #D4AF37;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #0A1A2F;
+    font-weight: 700;
+    font-size: 16px;
+}
+
+.affinity-dashboard-profile-info h4 {
+    font-size: 14px;
+    font-weight: 600;
+    margin: 0 0 4px 0;
+    color: #0A1A2F;
+}
+
+.affinity-dashboard-profile-info p {
+    font-size: 12px;
+    color: #2C3E50;
+    margin: 0;
+}
+
+.affinity-dashboard-logout {
+    width: 44px;
+    height: 44px;
+    border-radius: 50%;
+    border: 1px solid #E0E0E0;
+    background: white;
+    color: #2C3E50;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    transition: all 0.3s;
+}
+
+.affinity-dashboard-logout:hover {
+    border-color: #e74c3c;
+    color: #e74c3c;
+    transform: translateY(-2px);
+}
+
+/* ===== Quick Actions ===== */
+.affinity-dashboard-quick-actions {
+    display: flex;
+    gap: 16px;
+    margin-bottom: 30px;
+    flex-wrap: wrap;
+}
+
+.affinity-dashboard-quick-btn {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    padding: 12px 24px;
+    background: white;
+    color: #0A1A2F;
+    border: 1px solid #E0E0E0;
+    border-radius: 40px;
+    font-size: 14px;
+    font-weight: 500;
+    cursor: pointer;
+    transition: all 0.3s;
+}
+
+.affinity-dashboard-quick-btn:hover {
+    border-color: #D4AF37;
+    color: #D4AF37;
+    background: rgba(212, 175, 55, 0.05);
+    transform: translateY(-2px);
+}
+
+.affinity-dashboard-quick-btn svg {
+    color: #D4AF37;
+}
+
+.affinity-dashboard-quick-btn:hover svg {
+    color: #D4AF37;
+}
+
+/* ===== Stats Grid ===== */
+.affinity-dashboard-stats-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+    gap: 24px;
+    margin-bottom: 30px;
+}
+
+.affinity-dashboard-stat-card {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    padding: 24px;
+    background: white;
+    border-radius: 16px;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.03);
+    transition: all 0.3s;
+    position: relative;
+    overflow: hidden;
+    border: 1px solid #F0F0F0;
+}
+
+.affinity-dashboard-stat-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 15px 30px rgba(0, 0, 0, 0.08);
+}
+
+.affinity-dashboard-stat-card.affinity-dashboard-stat-gold {
+    border-bottom: 4px solid #D4AF37;
+}
+
+.affinity-dashboard-stat-card.affinity-dashboard-stat-navy {
+    border-bottom: 4px solid #0A1A2F;
+}
+
+.affinity-dashboard-stat-icon {
+    width: 60px;
+    height: 60px;
+    background: rgba(212, 175, 55, 0.1);
+    border-radius: 16px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #D4AF37;
+    font-size: 28px;
+}
+
+.affinity-dashboard-stat-navy .affinity-dashboard-stat-icon {
+    background: rgba(10, 26, 47, 0.05);
+    color: #0A1A2F;
+}
+
+.affinity-dashboard-stat-info h3 {
+    font-size: 32px;
+    font-weight: 700;
+    color: #0A1A2F;
+    margin: 0 0 4px 0;
+    line-height: 1;
+}
+
+.affinity-dashboard-stat-info p {
+    font-size: 14px;
+    color: #2C3E50;
+    margin: 0 0 8px 0;
+}
+
+.affinity-dashboard-stat-change {
+    font-size: 12px;
+    color: #27ae60;
+    background: rgba(39, 174, 96, 0.1);
+    padding: 4px 10px;
+    border-radius: 20px;
+    display: inline-block;
+}
+
+
+.affinity-dashboard-main-grid {
+    display: grid;
+    grid-template-columns: 1.5fr 1fr;
+    gap: 24px;
+}
+
+.affinity-dashboard-card {
+    background: white;
+    border-radius: 16px;
+    padding: 24px;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.02);
+    border: 1px solid #F0F0F0;
+    margin-bottom: 24px;
+}
+
+.affinity-dashboard-card-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 20px;
+}
+
+.affinity-dashboard-card-header h3 {
+    font-size: 18px;
+    font-weight: 600;
+    color: #0A1A2F;
+    margin: 0;
+    font-family: 'Playfair Display', serif;
+}
+
+.affinity-dashboard-view-all {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    background: none;
+    border: none;
+    color: #D4AF37;
+    font-size: 14px;
+    font-weight: 500;
+    cursor: pointer;
+    transition: all 0.3s;
+}
+
+.affinity-dashboard-view-all:hover {
+    color: #0A1A2F;
+    gap: 12px;
+}
+.affinity-dashboard-table-container {
+    overflow-x: auto;
+}
+
+.affinity-dashboard-table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.affinity-dashboard-table th {
+    text-align: left;
+    padding: 12px;
+    font-size: 13px;
+    font-weight: 600;
+    color: #2C3E50;
+    border-bottom: 2px solid #F0F0F0;
+}
+
+.affinity-dashboard-table td {
+    padding: 12px;
+    font-size: 14px;
+    color: #0A1A2F;
+    border-bottom: 1px solid #F0F0F0;
+}
+
+.affinity-dashboard-booking-id {
+    font-weight: 600;
+    color: #D4AF37;
+}
+
+.affinity-dashboard-amount {
+    font-weight: 700;
+    color: #0A1A2F;
+}
+.affinity-dashboard-badge {
+    display: inline-block;
+    padding: 4px 12px;
+    border-radius: 30px;
+    font-size: 12px;
+    font-weight: 600;
+}
+
+.affinity-dashboard-badge.confirmed {
+    background: rgba(39, 174, 96, 0.1);
+    color: #27ae60;
+}
+
+.affinity-dashboard-badge.pending {
+    background: rgba(243, 156, 18, 0.1);
+    color: #f39c12;
+}
+
+.affinity-dashboard-badge.checked-in {
+    background: rgba(52, 152, 219, 0.1);
+    color: #3498db;
+}
+
+.affinity-dashboard-priority {
+    display: inline-block;
+    padding: 4px 10px;
+    border-radius: 30px;
+    font-size: 11px;
+    font-weight: 600;
+}
+
+.affinity-dashboard-priority.high {
+    background: rgba(231, 76, 60, 0.1);
+    color: #e74c3c;
+}
+
+.affinity-dashboard-priority.medium {
+    background: rgba(243, 156, 18, 0.1);
+    color: #f39c12;
+}
+
+.affinity-dashboard-priority.low {
+    background: rgba(52, 152, 219, 0.1);
+    color: #3498db;
+}
+
+.affinity-dashboard-activity-list {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+.affinity-dashboard-activity-item {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    padding: 12px;
+    background: #F5F5F0;
+    border-radius: 12px;
+    transition: all 0.3s;
+}
+
+.affinity-dashboard-activity-item:hover {
+    background: white;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+}
+
+.affinity-dashboard-activity-icon {
+    width: 40px;
+    height: 40px;
+    border-radius: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 18px;
+    flex-shrink: 0;
+}
+
+.affinity-dashboard-activity-icon.booking {
+    background: rgba(212, 175, 55, 0.1);
+    color: #D4AF37;
+}
+
+.affinity-dashboard-activity-icon.checkin {
+    background: rgba(39, 174, 96, 0.1);
+    color: #27ae60;
+}
+
+.affinity-dashboard-activity-icon.service {
+    background: rgba(52, 152, 219, 0.1);
+    color: #3498db;
+}
+
+.affinity-dashboard-activity-icon.payment {
+    background: rgba(46, 204, 113, 0.1);
+    color: #2ecc71;
+}
+
+.affinity-dashboard-activity-details {
+    flex: 1;
+}
+
+.affinity-dashboard-activity-details p {
+    font-size: 14px;
+    color: #0A1A2F;
+    margin-bottom: 4px;
+}
+
+.affinity-dashboard-activity-details span {
+    font-size: 12px;
+    color: #2C3E50;
+}
+
+.affinity-dashboard-activity-time {
+    font-size: 12px;
+    color: #2C3E50;
+    opacity: 0.7;
+    flex-shrink: 0;
+}
+
+/* ===== Occupancy ===== */
+.affinity-dashboard-occupancy {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 16px;
+    margin-bottom: 20px;
+}
+
+.affinity-dashboard-occupancy-item {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+}
+
+.affinity-dashboard-occupancy-label {
+    font-size: 13px;
+    color: #2C3E50;
+}
+
+.affinity-dashboard-occupancy-value {
+    font-size: 24px;
+    font-weight: 700;
+    color: #0A1A2F;
+}
+
+.affinity-dashboard-occupancy-meter {
+    height: 24px;
+    background: #F5F5F0;
+    border-radius: 20px;
+    overflow: hidden;
+}
+
+.affinity-dashboard-meter-fill {
+    height: 100%;
+    background: linear-gradient(90deg, #D4AF37, #B4941C);
+    color: #0A1A2F;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 12px;
+    font-weight: 600;
+    border-radius: 20px;
+}
+
+.affinity-dashboard-tasks {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+.affinity-dashboard-task-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 12px;
+    background: #F5F5F0;
+    border-radius: 10px;
+}
+
+.affinity-dashboard-task-info p {
+    font-size: 14px;
+    font-weight: 600;
+    color: #0A1A2F;
+    margin-bottom: 4px;
+}
+
+.affinity-dashboard-task-time {
+    font-size: 12px;
+    color: #2C3E50;
+}
+.affinity-dashboard-quick-stats {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+}
+
+.affinity-dashboard-quick-stat-item {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.affinity-dashboard-quick-stat-icon {
+    width: 40px;
+    height: 40px;
+    background: rgba(212, 175, 55, 0.1);
+    border-radius: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #D4AF37;
+    font-size: 20px;
+}
+
+.affinity-dashboard-quick-stat-item h4 {
+    font-size: 18px;
+    font-weight: 700;
+    color: #0A1A2F;
+    margin-bottom: 4px;
+}
+
+.affinity-dashboard-quick-stat-item p {
+    font-size: 12px;
+    color: #2C3E50;
+    margin: 0;
+}
+
+/* ===== Responsive Design ===== */
+
+@media screen and (max-width: 1200px) {
+    .affinity-dashboard-main-grid {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+    
+    .affinity-dashboard-stats-grid {
+        grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+    }
+    
+    .affinity-dashboard-quick-stats {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+@media screen and (max-width: 992px) {
+    .affinity-dashboard {
+        padding: 20px;
+    }
+    
+    .affinity-dashboard-header {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 20px;
+        padding: 20px;
+    }
+    
+    .affinity-dashboard-header-right {
+        width: 100%;
+        flex-wrap: wrap;
+        gap: 15px;
+    }
+    
+    .affinity-dashboard-search {
+        width: 100%;
+        max-width: 100%;
+    }
+    
+    .affinity-dashboard-profile {
+        flex: 1;
+        justify-content: center;
+    }
+    
+    .affinity-dashboard-notification,
+    .affinity-dashboard-logout {
+        width: 48px;
+        height: 48px;
+    }
+    
+    .affinity-dashboard-stats-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 20px;
+    }
+    
+    .affinity-dashboard-stat-card {
+        padding: 20px;
+    }
+    
+    .affinity-dashboard-stat-info h3 {
+        font-size: 28px;
+    }
+}
+
+/* شاشات تابلت 768px فأقل */
+@media screen and (max-width: 768px) {
+    .affinity-dashboard {
+        padding: 15px;
+    }
+    
+    .affinity-dashboard-header-left {
+        width: 100%;
+        justify-content: space-between;
+    }
+    
+    .affinity-dashboard-header-left h1 {
+        font-size: 22px;
+    }
+    
+    .affinity-dashboard-header-left p {
+        font-size: 13px;
+    }
+    
+    .affinity-dashboard-profile-info {
+        display: none;
+    }
+    
+    .affinity-dashboard-quick-actions {
+        flex-direction: column;
+        gap: 12px;
+    }
+    
+    .affinity-dashboard-quick-btn {
+        width: 100%;
+        justify-content: center;
+        padding: 14px;
+    }
+    
+    .affinity-dashboard-stats-grid {
+        grid-template-columns: 1fr;
+        gap: 16px;
+    }
+    
+    .affinity-dashboard-stat-card {
+        padding: 18px;
+    }
+    
+    .affinity-dashboard-stat-info h3 {
+        font-size: 26px;
+    }
+    
+    .affinity-dashboard-card {
+        padding: 20px;
+    }
+    
+    .affinity-dashboard-card-header {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 12px;
+    }
+    
+    .affinity-dashboard-view-all {
+        align-self: flex-start;
+    }
+    
+    .affinity-dashboard-quick-stats {
+        grid-template-columns: 1fr;
+        gap: 16px;
+    }
+    
+    .affinity-dashboard-occupancy {
+        grid-template-columns: 1fr;
+        gap: 12px;
+    }
+    
+    .affinity-dashboard-activity-item {
+        flex-wrap: wrap;
+    }
+    
+    .affinity-dashboard-activity-time {
+        width: 100%;
+        text-align: left;
+        margin-left: 56px;
+    }
+    
+    .affinity-dashboard-task-item {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 10px;
+    }
+}
+
+/* شاشات جوال صغيرة 576px فأقل */
+@media screen and (max-width: 576px) {
+    .affinity-dashboard {
+        padding: 12px;
+    }
+    
+    .affinity-dashboard-header {
+        padding: 16px;
+    }
+    
+    .affinity-dashboard-header-left {
+        flex-wrap: wrap;
+        gap: 10px;
+    }
+    
+    .affinity-dashboard-logo {
+        font-size: 32px;
+    }
+    
+    .affinity-dashboard-header-left h1 {
+        font-size: 20px;
+        margin-bottom: 2px;
+    }
+    
+    .affinity-dashboard-header-right {
+        gap: 10px;
+    }
+    
+    .affinity-dashboard-notification,
+    .affinity-dashboard-logout {
+        width: 42px;
+        height: 42px;
+    }
+    
+    .affinity-dashboard-avatar {
+        width: 36px;
+        height: 36px;
+        font-size: 14px;
+    }
+    
+    .affinity-dashboard-stat-card {
+        padding: 16px;
+        gap: 15px;
+    }
+    
+    .affinity-dashboard-stat-icon {
+        width: 50px;
+        height: 50px;
+        font-size: 24px;
+    }
+    
+    .affinity-dashboard-stat-info h3 {
+        font-size: 24px;
+    }
+    
+    .affinity-dashboard-stat-info p {
+        font-size: 13px;
+        margin-bottom: 6px;
+    }
+    
+    .affinity-dashboard-stat-change {
+        font-size: 11px;
+        padding: 3px 8px;
+    }
+    
+    .affinity-dashboard-card {
+        padding: 16px;
+    }
+    
+    .affinity-dashboard-card-header h3 {
+        font-size: 17px;
+    }
+    
+    .affinity-dashboard-table th {
+        padding: 10px 8px;
+        font-size: 12px;
+    }
+    
+    .affinity-dashboard-table td {
+        padding: 10px 8px;
+        font-size: 13px;
+    }
+    
+    .affinity-dashboard-activity-item {
+        padding: 10px;
+        gap: 12px;
+    }
+    
+    .affinity-dashboard-activity-icon {
+        width: 36px;
+        height: 36px;
+        font-size: 16px;
+    }
+    
+    .affinity-dashboard-activity-details p {
+        font-size: 13px;
+    }
+    
+    .affinity-dashboard-activity-details span {
+        font-size: 11px;
+    }
+    
+    .affinity-dashboard-activity-time {
+        font-size: 11px;
+        margin-left: 48px;
+    }
+    
+    .affinity-dashboard-occupancy-value {
+        font-size: 22px;
+    }
+    
+    .affinity-dashboard-quick-stat-item h4 {
+        font-size: 16px;
+    }
+    
+    .affinity-dashboard-quick-stat-item p {
+        font-size: 11px;
+    }
+    
+    .affinity-dashboard-quick-stat-icon {
+        width: 36px;
+        height: 36px;
+        font-size: 18px;
+    }
+}
+@media screen and (max-width: 400px) {
+    .affinity-dashboard-header-left {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 8px;
+    }
+    
+    .affinity-dashboard-logo {
+        font-size: 28px;
+    }
+    
+    .affinity-dashboard-header-left h1 {
+        font-size: 18px;
+    }
+    
+    .affinity-dashboard-header-right {
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+    
+    .affinity-dashboard-profile {
+        width: 100%;
+        justify-content: center;
+    }
+    
+    .affinity-dashboard-stat-card {
+        flex-direction: column;
+        text-align: center;
+        gap: 12px;
+    }
+    
+    .affinity-dashboard-stat-icon {
+        margin: 0 auto;
+    }
+    
+    .affinity-dashboard-table {
+        display: block;
+        overflow-x: auto;
+        white-space: nowrap;
+    }
+    
+    .affinity-dashboard-activity-item {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+    
+    .affinity-dashboard-activity-icon {
+        margin-bottom: 5px;
+    }
+    
+    .affinity-dashboard-activity-time {
+        margin-left: 0;
+    }
+}
+.affinity-dashboard ::-webkit-scrollbar {
+    width: 8px;
+    height: 8px;
+}
+
+.affinity-dashboard ::-webkit-scrollbar-track {
+    background: #F5F5F0;
+}
+
+.affinity-dashboard ::-webkit-scrollbar-thumb {
+    background: #D4AF37;
+    border-radius: 4px;
+}
+
+.affinity-dashboard ::-webkit-scrollbar-thumb:hover {
+    background: #B4941C;
+}
+
+
+.affinity-dashboard * {
+    max-width: 100%;
+}
+
+.affinity-dashboard-modal {
+    width: 90%;
+    max-width: 900px;
+    max-height: 90vh;
+    overflow-y: auto;
+}
+
+@media screen and (max-width: 600px) {
+    .affinity-dashboard-table th:nth-child(4),
+    .affinity-dashboard-table td:nth-child(4),
+    .affinity-dashboard-table th:nth-child(5),
+    .affinity-dashboard-table td:nth-child(5) {
+        display: none;
+    }
+}
+
+@media screen and (max-width: 480px) {
+    .affinity-dashboard-table th:nth-child(3),
+    .affinity-dashboard-table td:nth-child(3),
+    .affinity-dashboard-table th:nth-child(6),
+    .affinity-dashboard-table td:nth-child(6) {
+        display: none;
+    }
+}
+
+.affinity-dashboard-quick-btn {
+    white-space: nowrap;
+}
+
+@media screen and (max-width: 768px) {
+    .affinity-dashboard-quick-btn {
+        white-space: normal;
+        text-align: center;
+    }
+}
+
+
+.affinity-dashboard-stat-card {
+    min-width: 0;
+}
+
+.affinity-dashboard-stat-info {
+    min-width: 0;
+    flex: 1;
+}
+
+.affinity-dashboard-stat-info h3,
+.affinity-dashboard-stat-info p,
+.affinity-dashboard-stat-change {
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+@media screen and (max-width: 480px) {
+    .affinity-dashboard-stat-info h3,
+    .affinity-dashboard-stat-info p,
+    .affinity-dashboard-stat-change {
+        white-space: normal;
+    }
+}
