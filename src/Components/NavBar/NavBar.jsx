@@ -37,7 +37,9 @@ const Navbar = () => {
 
     const userLinks = [
         { path: '/', label: 'Home' },
+        {path:'#About' , label:'About'},
         { path: '/rooms', label: 'Rooms & Suites' },
+        {path:'#Contact' ,label:'Contact'},
         { path: '/restaurant', label: 'Restaurant' }
     ];
 
@@ -54,7 +56,6 @@ const Navbar = () => {
     return (
         <nav className={`navbar ${isAdmin ? 'admin-navbar' : ''}`}>
             <div className="container navbar-container">
-                {/* Logo على اليسار */}
                 <div className="logo-container" onClick={() => handleNavigation('/')}>
                     <FaHotel className="logo-icon" />
                     <div className="logo-text">
@@ -62,22 +63,17 @@ const Navbar = () => {
                         <p className="logo-subtitle">LUXURY HOTEL & RESORT</p>
                     </div>
                 </div>
-
-                {/* القائمة في النص */}
                 <div className="desktop-menu">
                     {navLinks.map((link) => (
                         <button
                             key={link.path}
                             className={`nav-link ${location.pathname === link.path ? 'active' : ''}`}
-                            onClick={() => handleNavigation(link.path)}
-                        >
+                            onClick={() => handleNavigation(link.path)} >
                             {link.icon && <span className="nav-icon">{link.icon}</span>}
                             {link.label}
                         </button>
                     ))}
                 </div>
-
-                {/* الجهة اليمنى - My Bookings للمستخدم / فارغ للأدمن */}
                 <div className="right-section">
                     {!isAdmin && (
                         <button 
